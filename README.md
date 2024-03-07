@@ -1,4 +1,5 @@
 <h2 align="left">Hi 👋! My name is Hamzah Alhalabi<br>I am a passionate Data Analyst</h2>
+Currently learning and working on TensorFlow, Oracle BI & Postman
 
 ###
 
