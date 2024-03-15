@@ -21,7 +21,7 @@ You learned Python because of its easy syntax, I learn Python because of its ver
 <img align="right" height="150" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzIzdXZlOGZ4NWk0cXl0bTBqdDhqbmNrOTBkZDk5eGozNnAxeHh4OSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qgQUggAC3Pfv687qPC/giphy.gif"  />
 
 ###
-
+### Languages and Tools:
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
   <img width="12" />
@@ -50,7 +50,7 @@ You learned Python because of its easy syntax, I learn Python because of its ver
   <img src="https://cdn.simpleicons.org/vercel/000000" height="30" alt="vercel logo"  />
 </div>
 
-###
+###  
 
 <div align="left">
   <a href="hamza.al.halabi987@gmail.com" target="_blank">
