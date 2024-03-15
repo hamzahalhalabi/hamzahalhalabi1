@@ -1,5 +1,6 @@
 <h2 align="left">Hi 👋! My name is Hamzah Alhalabi<br>I am a passionate Data Analyst</h2>
-Currently learning and working on TensorFlow, Oracle BI & Postman
+You learned Python because of its easy syntax, I learn Python because of its versatility and wide range of applications; we are not the same.<br>
+Currently learning and working on TensorFlow & Cython
 
 ###
 
